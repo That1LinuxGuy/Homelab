@@ -9,6 +9,7 @@
     ./common/print.nix
     ./common/kernel.nix
     ./common/boot.nix
+    ./common/docker.nix
     ./cosmic/cosmic.nix
     ./games/luanti.nix
     ./cac-card/cac.nix

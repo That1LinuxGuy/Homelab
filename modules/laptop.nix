@@ -8,6 +8,7 @@
     ./common/network.nix
     ./common/print.nix
     ./common/boot.nix
+    ./common/docker.nix
     ./common/kernel.nix
     ./games/luanti.nix
     ./packages/unstable.nix
