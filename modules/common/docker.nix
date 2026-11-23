@@ -4,6 +4,7 @@
 # Add docker compatibility
 
 {
+  virtualisation.piceUSBRedirection.enable = true;
   virtualisation.docker.enable = true;
 
   users.users.mcallen.extraGroups = [ "docker" ];
