@@ -11,7 +11,11 @@
     ./common/boot.nix
     ./common/docker.nix
     ./cosmic/cosmic.nix
+<<<<<<< HEAD
     ./games/luanti.nix
+=======
+    ./packages/unstable.nix
+>>>>>>> 344255e (add winboat)
     ./cac-card/cac.nix
   ];
 }
