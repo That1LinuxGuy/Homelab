@@ -10,7 +10,7 @@
     "mcallen" = {
       isNormalUser = true;
       description = "mcallen";
-      extraGroups = [ "networkmanager" "wheel" "k3s" "ipnut" "scanner" "lp" ];
+      extraGroups = [ "networkmanager" "wheel" "k3s" "ipnut" "scanner" "lp" "docker" "kvm" ];
       linger = true;
     };
     "shelby" = {
