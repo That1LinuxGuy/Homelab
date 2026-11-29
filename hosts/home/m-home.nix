@@ -48,6 +48,7 @@
     kubectl
     fluxcd
     terraform
+    opentofu
     python313Packages.huggingface-hub
   ];
 }
