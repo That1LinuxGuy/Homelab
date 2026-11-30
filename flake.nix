@@ -66,6 +66,7 @@
           ./hosts/pikachu/pikachu.nix
           ./modules/school.nix
           inputs.home-manager.nixosModules.home-manager
+          inputs.determinate.nixosModules.default
         ];
       };
  

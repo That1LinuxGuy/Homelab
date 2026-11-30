@@ -29,7 +29,7 @@ resource "proxmox_virtual_environment_vm" "vm" {
   }
 
   memory {
-    dedicated = 6000
+    dedicated = 8192
   }
 
   disk {
