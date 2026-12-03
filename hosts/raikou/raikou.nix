@@ -42,6 +42,7 @@
       vpl-gpu-rt
       libva
       intel-compute-runtime
+      level-zero
     ];
   };
 
