@@ -20,8 +20,6 @@
 
     inferzero-nix.url = "github:That1LinuxGuy/inferzero-nix";
 
-    comfy.url = "github:utensils/comfyui-nix";
-
     # NixOS Home Manager
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
@@ -81,7 +79,6 @@
           ./modules/laptop.nix
           ./modules/cac-card/cac.nix
           ./modules/llama/comfy.nix
-          inputs.comfy.nixosModules.default
           inputs.home-manager.nixosModules.home-manager
           inputs.determinate.nixosModules.default
         ];
