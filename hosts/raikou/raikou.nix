@@ -27,6 +27,16 @@
 
   # Enable flakes
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  # Configure the daemon: flake nixConfig cannot add trusted caches for an
+  # untrusted user when builds are handled by the system Nix daemon.
+  nix.settings.extra-substituters = [
+    "https://comfyui.cachix.org"
+    "https://nix-community.cachix.org"
+  ];
+  nix.settings.extra-trusted-public-keys = [
+    "comfyui.cachix.org-1:33mf9VzoIjzVbp0zwj+fT51HG0y31ZTK3nzYZAX0rec="
+    "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
+  ];
 
   #  Enable the X11 windowing system.
   # You can disable this if you're only using the Wayland session.
