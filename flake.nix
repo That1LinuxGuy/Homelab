@@ -20,7 +20,7 @@
 
     inferzero-nix.url = "github:That1LinuxGuy/inferzero-nix";
 
-    comfyui.url = "github:utensils/comfyui-nix";
+    comfy.url = "github:utensils/comfyui-nix";
 
     # NixOS Home Manager
     home-manager = {

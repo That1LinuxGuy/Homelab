@@ -51,7 +51,7 @@
         "type": "github"
       }
     },
-    "comfyui": {
+    "comfy": {
       "inputs": {
         "flake-parts": "flake-parts",
         "nixpkgs": "nixpkgs"
@@ -566,7 +566,7 @@
     },
     "root": {
       "inputs": {
-        "comfyui": "comfyui",
+        "comfy": "comfy",
         "determinate": "determinate",
         "hermes-agent": "hermes-agent",
         "home-manager": "home-manager_2",
