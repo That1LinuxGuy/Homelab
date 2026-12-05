@@ -18,7 +18,7 @@
         "/var/lib/models/flux:/models:ro"
       ];
 
-      ports = [ "127.0.0.1:1234:1234" ];
+      ports = [ "0.0.0.0:1234:1234" ];
       cmd = [
         "--model-dir" "/models"
         "--listen-ip" "0.0.0.0"
