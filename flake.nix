@@ -78,7 +78,7 @@
           ./hosts/raikou/raikou.nix
           ./modules/laptop.nix
           ./modules/cac-card/cac.nix
-          ./modules/llama/comfy.nix
+          ./modules/llama/sd-server.nix
           inputs.home-manager.nixosModules.home-manager
           inputs.determinate.nixosModules.default
         ];
