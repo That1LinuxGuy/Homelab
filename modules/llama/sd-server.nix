@@ -12,6 +12,7 @@
         "--device=/dev/dri"
         "--init"
         "--entrypoint=/sd-server"
+        "--vae-tiling"
       ];
 
       volumes = [
@@ -23,6 +24,7 @@
         "--model-dir" "/models"
         "--listen-ip" "0.0.0.0"
         "--listen-port" "1234"
+        "--cors-origins" "http://raikou.spangled-vibes.ts.net:1234"
       ];
     };
   };
