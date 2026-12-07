@@ -20,8 +20,6 @@
 
   home.packages = with pkgs; [
     # Windows VM stuff
-    winboat
-    quickemu
     spice-gtk
     virt-viewer
 
