@@ -30,9 +30,9 @@
         "--listen-ip" "0.0.0.0"
         "--listen-port" "1234"
         "--cors-origins" "http://raikou.spangled-vibes.ts.net:1234"
-        "--backend" "diffusion=vulkan0,vae=cpu"
+        "--backend" "diffusion=vulkan0,vae=vulkan0"
         "--conditioning-cache-size" "4"   # Experimental
-        "--flash-attn" "off,diffusion=on" # Experimental
+        "--conv-direct" "on"              # Experimental
       ];
     };
   };
