@@ -27,7 +27,8 @@
     };
 
   swapDevices =
-    [ { device = "/dev/mapper/luks-c0f2f237-921c-40ca-b7de-6a97be77a458"; }
+    [ 
+      { device = "/swapfile"; size = 8192; }
     ];
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
