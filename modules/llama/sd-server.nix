@@ -29,10 +29,9 @@
         "--output-dir" "/output"
         "--listen-ip" "0.0.0.0"
         "--listen-port" "1234"
-        "--cors-origins" "http://raikou.spangled-vibes.ts.net:1234"
-        "--backend" "diffusion=vulkan0,vae=vulkan0"
+        "--cors-origins" "http://hermes.spangled-vibes.ts.net:1234"
+        "--backend" "te=cpu,diffusion=vulkan0,vae=cpu"
         "--conditioning-cache-size" "4"   # Experimental
-        "--conv-direct" "on"              # Experimental
       ];
     };
   };

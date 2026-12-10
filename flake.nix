@@ -123,7 +123,9 @@
         specialArgs = { inherit inputs; };
         modules = [
           ./hosts/hermes/hermes.nix
-        inputs.hermes-agent.nixosModules.default
+          ./modules/server.nix
+          inputs.hermes-agent.nixosModules.default
+          inputs.home-manager.nixosModules.home-manager
         ];
       };
       

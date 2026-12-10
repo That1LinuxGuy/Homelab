@@ -5,9 +5,9 @@
 {
   imports = [
     ./common/default.nix
-    ./common/mcallen.nix
     ./common/network.nix
     ./common/kubernetes.nix
     ./k3s/k3s-server.nix
+    ./llama/sd-server.nix
   ];
 }
