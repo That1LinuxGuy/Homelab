@@ -10,6 +10,7 @@
     ./common/boot.nix
     ./common/docker.nix
     ./common/kernel.nix
+    ./common/share.nix
     ./games/luanti.nix
     ./packages/unstable.nix
     ./cosmic/cosmic.nix
