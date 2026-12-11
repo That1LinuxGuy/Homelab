@@ -21,6 +21,18 @@
   networking.hostName = "eevee"; # Define your hostname.
 
   hardware.bluetooth.enable = true;
+  hardware.graphics = {
+    enable = true;
+    extraPackages = with pkgs; [
+      vpl-gpu-rt
+      intel-media-driver
+      intel-compute-runtime
+    ];
+  };
+
+  environment.sessionVariables = {
+    LIBVA_DRIVER_NAME = "iHD";
+  };
 
   # Configure keymap in X11
   services.xserver.xkb = {
