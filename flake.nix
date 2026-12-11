@@ -65,6 +65,7 @@
         modules = [
           ./hosts/pikachu/pikachu.nix
           ./modules/school.nix
+          ./modules/llama/kokoro.nix
           inputs.home-manager.nixosModules.home-manager
           inputs.determinate.nixosModules.default
         ];
