@@ -274,11 +274,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1796658980,
-        "narHash": "sha256-iRNfu34TadPrJc1Q91+dAAwqxHqSj+osp3eWFW5F6HM=",
+        "lastModified": 1796966480,
+        "narHash": "sha256-3XiFYad50piGGwBEw0P87HlLKYc7Z++KgSVtd8NBYv0=",
         "owner": "That1LinuxGuy",
         "repo": "inferzero-nix",
-        "rev": "e840e676c9b09ce56e76cca800a2e9a4633ca872",
+        "rev": "9e421e7671f2448af99f3c9de33650e09d8c81af",
         "type": "github"
       },
       "original": {
