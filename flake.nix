@@ -79,6 +79,7 @@
           ./modules/laptop.nix
           ./modules/cac-card/cac.nix
           ./modules/llama/sd-server.nix
+          ./modules/llama/kokoro.nix
           inputs.home-manager.nixosModules.home-manager
           inputs.determinate.nixosModules.default
         ];

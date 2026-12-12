@@ -5,8 +5,6 @@ let
 in
 {
   options.services.kokoro = {
-    enable = lib.mkEnableOption "the Kokoro-82M text-to-speech API";
-
     image = lib.mkOption {
       type = lib.types.str;
       default = "ghcr.io/remsky/kokoro-fastapi-cpu:v0.10.0";
@@ -46,7 +44,7 @@ in
     };
   };
 
-  config = lib.mkIf cfg.enable {
+  config = {
     virtualisation.oci-containers = {
       backend = lib.mkDefault "podman";
       containers.kokoro = {

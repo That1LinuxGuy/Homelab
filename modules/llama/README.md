@@ -7,17 +7,17 @@ an empty directory over them. The image is downloaded on first start, which
 requires network access and may take a while.
 
 Add this to a host configuration (adjust the import path), or add the module to
-that host's `modules` list in `flake.nix` and enable the service in its host file:
+that host's `modules` list in `flake.nix`:
 
 ```nix
 {
   imports = [ ../../modules/llama/kokoro.nix ];
-  services.kokoro.enable = true;
 }
 ```
 
-Then rebuild, for example: `sudo nixos-rebuild switch --flake .#raikou`.
-No hosts are enabled automatically by this module.
+Importing the module starts Kokoro automatically after a rebuild, for example:
+`sudo nixos-rebuild switch --flake .#raikou`. To stop or start it temporarily,
+use `sudo systemctl stop podman-kokoro` or `sudo systemctl start podman-kokoro`.
 
 - Web UI: <http://127.0.0.1:8880/web>
 - API docs: <http://127.0.0.1:8880/docs>
@@ -40,7 +40,6 @@ LAN, explicitly opt in:
 
 ```nix
 services.kokoro = {
-  enable = true;
   listenAddress = "0.0.0.0";
   port = 8880;
   openFirewall = true;
