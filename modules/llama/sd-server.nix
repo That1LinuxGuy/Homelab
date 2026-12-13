@@ -10,7 +10,7 @@
   virtualisation.oci-containers = {
     backend = "podman";
     containers.sd-server = {
-      image = "ghcr.io/leejet/stable-diffusion.cpp@sha256:f75ed0c40b248f8161dbb4de94e1328d8865d298ed58d247fe6476219f03a900";
+      image = "ghcr.io/leejet/stable-diffusion.cpp:master-vulkan";
       pull = "missing";
       extraOptions = [
         "--device=/dev/dri"
@@ -29,8 +29,8 @@
         "--output-dir" "/output"
         "--listen-ip" "0.0.0.0"
         "--listen-port" "1234"
-        "--cors-origins" "http://hermes.spangled-vibes.ts.net:1234"
-        "--backend" "te=cpu,diffusion=vulkan0,vae=cpu"
+        "--cors-origins" "http://raikou.spangled-vibes.ts.net:1234"
+        "--backend" "te=vulkan0,diffusion=vulkan0,vae=vulkan0"
         "--conditioning-cache-size" "4"   # Experimental
       ];
     };
