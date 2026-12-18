@@ -33,7 +33,8 @@
         "--host" "0.0.0.0"
         "--port" "8888"
         "--n-gpu-layers" "99"
-        "--ctx-size" "16384"
+        "--ctx-size" "65536"
+        "--jinja"
         "--flash-attn" "auto"
         "--parallel" "1"
       ];
