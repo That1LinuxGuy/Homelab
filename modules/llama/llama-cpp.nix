@@ -12,7 +12,7 @@
     backend = "podman";
   
     containers.llama-server = {
-      image = "ghcr.io/ggml-org/llama.cpp:server-vulkan";
+      image = "ghcr.io/ggml-org/llama.cpp:server-intel";
       pull = "missing";
       autoStart = true;
   
@@ -20,6 +20,10 @@
         "--device=/dev/dri"
         "--init"
       ];
+
+      environment = {
+        ONEAPI_DEVICE_SELECTOR = "level_zero:gpu";
+      };
   
       volumes = [
         "/var/lib/models/gemma:/models:ro"
@@ -36,6 +40,8 @@
         "--cache-type-k" "q8_0"
         "--cache-type-v" "q8_0"
         "--ctx-size" "65536"
+        # Limit prompt-processing scratch VRAM without shrinking the context.
+        "--ubatch-size" "64"
         "--jinja"
         "--flash-attn" "auto"
         "--parallel" "1"
