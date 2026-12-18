@@ -28,7 +28,7 @@
       ports = [ "0.0.0.0:8888:8888" ];
   
       cmd = [
-        "--model" "/models/gemma-4-26b-a4b.gguf"
+        "--model" "/models/gemma-4-26B-a4b.gguf"
         "--alias" "gemma-4-26b-a4b"
         "--host" "0.0.0.0"
         "--port" "8888"
