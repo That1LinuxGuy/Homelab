@@ -125,6 +125,7 @@
         modules = [
           ./hosts/hermes/hermes.nix
           ./modules/server.nix
+          ./modules/llama/llama-cpp.nix
           inputs.hermes-agent.nixosModules.default
           inputs.home-manager.nixosModules.home-manager
         ];
