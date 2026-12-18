@@ -66,6 +66,7 @@
           ./hosts/pikachu/pikachu.nix
           ./modules/school.nix
           ./modules/llama/kokoro.nix
+          ./modules/cac-card/cac.nix
           inputs.home-manager.nixosModules.home-manager
         ];
       };
