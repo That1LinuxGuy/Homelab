@@ -33,7 +33,13 @@
 
   services.hermes-agent = {
     enable = true;
-    settings = {
+    settings.model = {
+      provider = "custom";
+      default = "gemma-4-26b-a4b";
+      base_url = "http://127.0.0.1:8888/v1";
+      api_mode = "chat_completions";
+      # Keep in sync with --ctx-size in modules/llama/llama-cpp.nix.
+      context_length = 65536;
     };
     addToSystemPackages = true;
   };
@@ -76,7 +82,7 @@
   services.openssh.enable = true;
 
   # Open ports in the firewall.
-  networking.firewall.allowedTCPPorts = [ 1234 ];
+  # networking.firewall.allowedTCPPorts = [ 1234 ];
   # networking.firewall.allowedUDPPorts = [ ... ];
   # Or disable the firewall altogether.
   # networking.firewall.enable = false;
