@@ -64,8 +64,7 @@
         specialArgs = { inherit inputs; };
         modules = [
           ./hosts/pikachu/pikachu.nix
-          ./modules/school.nix
-          ./modules/llama/kokoro.nix
+          ./modules/laptop.nix
           ./modules/cac-card/cac.nix
           inputs.home-manager.nixosModules.home-manager
         ];
@@ -81,6 +80,7 @@
           ./modules/cac-card/cac.nix
           ./modules/llama/sd-server.nix
           ./modules/llama/kokoro.nix
+          ./modules/packages/inferzero.nix
           inputs.home-manager.nixosModules.home-manager
           inputs.determinate.nixosModules.default
         ];
