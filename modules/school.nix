@@ -9,7 +9,6 @@
     ./common/print.nix
     ./common/kernel.nix
     ./common/boot.nix
-    ./common/docker.nix
     ./cosmic/cosmic.nix
     ./packages/unstable.nix
     ./cac-card/cac.nix
