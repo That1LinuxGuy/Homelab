@@ -40,6 +40,7 @@
     retroarch-free
     pcsx2
     luanti
+    moonlight-qt
 
     # dev tools
     wget
