@@ -33,6 +33,9 @@
 
   services.hermes-agent = {
     enable = true;
+    environmentFiles = [
+      "/etc/hermes/hermes-telegram.env"
+    ];
     settings.model = {
       provider = "custom";
       default = "gemma-4-26b-a4b";
