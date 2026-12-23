@@ -16,9 +16,18 @@
   services.xserver.enable = true;
   networking.hostName = "pikachu"; # Define your hostname.
 
-
   # Enable the KDE Plasma Desktop Environment.
   hardware.bluetooth.enable = true;
+  hardware.graphics = {
+    enable = true;
+    enable32Bit = true;
+
+    extraPackages = with pkgs; [
+      intel-media-driver
+      vpl-gpu-rt
+      libva
+    ];
+  };
 
   # Configure keymap in X11
   services.xserver.xkb = {
