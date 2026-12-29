@@ -35,6 +35,7 @@
     switcheroo
     upscayl
     loupe
+    mpvpaper
 
     # gaming stuff
     retroarch-free
