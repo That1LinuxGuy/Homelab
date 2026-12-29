@@ -52,4 +52,20 @@
     opentofu
     python313Packages.huggingface-hub
   ];
+
+  systemd.user.services.mpvpaper = {
+    Unit = {
+      Description = "Video Wallpaper";
+      PartOf = [ "cosmic-session.target" ];
+      StartLimitIntervalSec = 0;
+    };
+  
+    Service = {
+      ExecStart = ''${pkgs.mpvpaper}/bin/mpvpaper -vs -a full -o "no-audio loop" ALL ${config.home.homeDirectory}/Videos/movie.mp4'';
+      Restart = "always";
+      RestartSec = 1;
+    };
+  
+    Install.WantedBy = [ "cosmic-session.target" ];
+  };
 }
