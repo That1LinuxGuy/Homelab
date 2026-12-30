@@ -14,6 +14,7 @@
     port = 22
     user = share
     key_file = /root/.ssh/share
+    host_key_algorithms = ssh-ed25519
     known_hosts_file = /root/.ssh/known_hosts
     shell_type = none
   '';
