@@ -22,14 +22,14 @@
       ];
 
       volumes = [
-        "/var/lib/models/qwen:/models:ro"
+        "/var/lib/models/4qwen:/models:ro"
       ];
   
       ports = [ "0.0.0.0:8888:8888" ];
   
       cmd = [
-        "--model" "/models/Qwen3.5-35B-A3B-UD-IQ4_XS.gguf"
-        "--alias" "qwen3.5-35b-a3b"
+        "--model" "/models/Qwen4-35B-A3B-Uncensored-AD-IQ4_XS-00001-of-00002.gguf"
+        "--alias" "qwen4-35b-a3b"
         # "--alias" "gpt-oss-20b"
         # "--alias" "gemma-4-26b-a4b"
         "--host" "0.0.0.0"
@@ -43,6 +43,8 @@
         "--jinja"
         "--flash-attn" "auto"
         "--parallel" "1"
+        "--lazy-load" "on"
+        "--load-mode" "mmap"
       ];
     };
   };
