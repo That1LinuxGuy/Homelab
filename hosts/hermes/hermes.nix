@@ -70,6 +70,17 @@
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
+  environment.systemPackages = with pkgs; [
+    (python3.withPackages (ps: with ps; [
+      requests
+      pillow
+      pyyaml
+      beautifulsoup4
+    ]))
+    curl
+    jq
+    git
+  ];
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.

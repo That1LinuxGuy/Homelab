@@ -22,18 +22,19 @@
       ];
 
       volumes = [
-        "/var/lib/models/gemma:/models:ro"
+        "/var/lib/models/qwen:/models:ro"
       ];
   
       ports = [ "0.0.0.0:8888:8888" ];
   
       cmd = [
-        "--model" "/models/gemma-4-26B-IQ4_NL.gguf"
-        "--alias" "gemma-4-26b-a4b"
+        "--model" "/models/Qwen3.5-35B-A3B-UD-IQ4_XS.gguf"
+        "--alias" "qwen3.5-35b-a3b"
+        # "--alias" "gpt-oss-20b"
+        # "--alias" "gemma-4-26b-a4b"
         "--host" "0.0.0.0"
         "--port" "8888"
-        "--cpu-moe"
-        "--no-kv-offload"
+        "--n-gpu-layers" "all"
         "--cache-type-k" "q8_0"
         "--cache-type-v" "q8_0"
         "--ctx-size" "65536"
